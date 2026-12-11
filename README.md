@@ -1,5 +1,11 @@
 # Aniversário de Prêmios — Hotsite Promocional Interativo
 
+![React 18](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![Vite 7](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
+![Axios Mock Adapter](https://img.shields.io/badge/Axios-Mock_Adapter-5A29E4?logo=axios&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animations-0055FF?logo=framer&logoColor=white)
+
 > **Live Demo:** `[ADICIONAR LINK DA VERCEL APÓS DEPLOY]`
 >
 > **Modo Portfólio Interativo:** esta aplicação roda **100% no navegador**, sem necessidade de backend ou banco de dados externo. Todas as requisições REST são interceptadas na camada do Axios por um **Mock Adapter** com persistência em `localStorage`, mantendo intacta a arquitetura original de produção.
@@ -86,8 +92,8 @@ A aplicação preserva 100% da arquitetura original de consumo de API REST, alte
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/clyver0/portfolio-ang-aniv-05-26.git
-cd portfolio-ang-aniv-05-26
+git clone https://github.com/clyver0/react-gamified-promo-portal.git
+cd react-gamified-promo-portal
 
 # 2. Instale as dependências
 npm install
