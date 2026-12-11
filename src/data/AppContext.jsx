@@ -1,0 +1,38 @@
+import { createContext, useState, useEffect, useMemo } from "react";
+import { useLocation } from "react-router-dom";
+
+export const AppContext = createContext();
+
+  export const activeLinks = [
+    // "/game/",
+    // "/minhas-metas/",
+    // "/meus-cupons/",
+    // "/meus-premios/"
+  ]
+  
+export function AppProvider({ children }) {
+  const [bgPrimaryTop, setBgPrimaryTop] = useState(false);
+  const [bgPrimaryBottom, setBgPrimaryBottom] = useState(false);
+
+  const location = useLocation();
+
+  useEffect(() => {
+    const isActive = activeLinks.includes(location.pathname);
+
+    setBgPrimaryTop(isActive);
+    setBgPrimaryTop(isActive);
+
+  }, [location.pathname, activeLinks]);
+
+
+  
+
+  return (
+    <AppContext.Provider value={{         bgPrimaryBottom,
+        setBgPrimaryBottom,
+        bgPrimaryTop,
+        setBgPrimaryTop, }}>
+      {children}
+    </AppContext.Provider>
+  );
+}

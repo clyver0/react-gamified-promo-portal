@@ -1,0 +1,106 @@
+@font-face {
+  font-family: "Museo Sans";
+  src: url("/fonts/Museo Sans 300.otf");
+  font-weight: 300;
+  font-display: swap;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Museo Sans";
+  src: url("/fonts/Museo Sans 500.otf");
+  font-weight: 500;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo Sans";
+  src: url("/fonts/Museo Sans 700.otf");
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Museo Sans";
+  src: url("/fonts/Museo Sans 900.otf");
+  font-weight: 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+@theme {
+  /* Fontes */
+
+  --font-paragraph: "Museo Sans", sans-serif;
+  --font-title: "Museo Sans", sans-serif;
+  /* Colors */
+  --color-primary-100: #fde7ea;
+  --color-primary-300: #f46a78;
+  --color-primary-500: #e71429;
+  --color-primary-700: #b20f22;
+  --color-primary-900: #7a0a18;
+
+  --color-accent-100: #fffece;
+  --color-accent-300: #fffca1;
+  --color-accent-500: #fff67b;
+  --color-accent-700: #d6b143;
+
+  --color-secondary-100: #bfcae7;
+  --color-secondary-300: #577af4;
+  --color-secondary-500: #233f92;
+  --color-secondary-700: #1a2f6e;
+  --color-secondary-900: #111f4a;
+
+  --color-reprovado: #ffa2a2;
+  --color-pendente: #ffb86a;
+  --color-aprovado: #7bf1a8;
+
+  --color-whatsapp-green: #25d366;
+  --color-whatsapp-cyan: #128c7e;
+
+  --color-success: #16a34a;
+  --color-error: #f87171;
+
+  --color-placeholder: #999999;
+
+  /* Shadows */
+
+  --shadow-xs: 0px 4px 10px var(--color-secondary-100);
+  --shadow-sm: 0px 4px 25px var(--color-secondary-100);
+  --shadow-md: 0px 4px 50px var(--color-secondary-100);
+  --shadow-lg: 0px 4px 100px var(--color-secondary-100);
+  --shadow-xl: 0px 4px 200px var(--color-secondary-100);
+
+  --shadow-neon-xs: 0px 0px 10px var(--color-accent-500);
+  --shadow-neon-sm: 0px 0px 25px var(--color-accent-500);
+  --shadow-neon-md: 0px 0px 50px var(--color-accent-500);
+  --shadow-neon-lg: 0px 0px 100px var(--color-accent-500);
+  --shadow-neon-xl: 0px 0px 200px var(--color-accent-500);
+
+  --drop-shadow-xs: 0px 4px 10px var(--color-secondary-100);
+  --drop-shadow-sm: 0px 4px 25px var(--color-secondary-100);
+  --drop-shadow-md: 0px 4px 50px var(--color-secondary-100);
+  --drop-shadow-lg: 0px 4px 100px var(--color-secondary-100);
+  --drop-shadow-xl: 0px 4px 200px var(--color-secondary-100);
+
+  --drop-shadow-neon-xs: 0px 0px 10px var(--color-accent-500);
+  --drop-shadow-neon-sm: 0px 0px 25px var(--color-accent-500);
+  --drop-shadow-neon-md: 0px 0px 50px var(--color-accent-500);
+  --drop-shadow-neon-lg: 0px 0px 100px var(--color-accent-500);
+  --drop-shadow-neon-xl: 0px 0px 200px var(--color-accent-500);
+
+  --background-image-primary: url("/images/base/bg-primary.webp");
+  --background-image-secondary: url("/images/base/bg-secondary.webp");
+  --background-image-secondary-neg: url("/images/base/bg-secondary-neg.webp");
+  --background-image-accent: url("/images/base/bg-accent.webp");
+
+  --radius-5xl: 64px;
+
+
+/* Max Width */
+
+  --max-width-8xl: 96rem;
+}
+
+

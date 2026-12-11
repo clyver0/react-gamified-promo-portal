@@ -1,0 +1,1 @@
+﻿Versão de demonstração para portfólio. Os dados exibidos nesta aplicação são fictícios e simulados localmente no navegador.
