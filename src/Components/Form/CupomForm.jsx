@@ -1,15 +1,16 @@
 import QrScanner from "qr-scanner";
 import React, { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import Swal from "sweetalert2";
 import { Button } from "../../Components/Button.jsx";
 import { Input } from "../../Components/Form/Input.jsx";
 import * as masks from "../../functions/form/masks";
 import { validate } from "../../functions/form/validation";
-import { triggerSwal } from "../../functions/swal.js";
 import api from "../../services/api.js";
 import Container from "../Container.jsx";
 
 export const CupomForm = () => {
+  const navigate = useNavigate();
   const [chaveAcesso, setChaveAcesso] = useState("");
   const isDemoMode = import.meta.env.VITE_DEMO_MODE === "true";
 
@@ -87,7 +88,17 @@ export const CupomForm = () => {
 
     try {
       await api.post("/coupon", { codigo: formData });
-      triggerSwal("Cupom cadastrado com sucesso!", "", "success", "", "<a href='/meus-cupons/'>Ver Cupons</a>");
+      const result = await Swal.fire({
+        icon: "success",
+        title: "Cupom cadastrado com sucesso!",
+        showCloseButton: true,
+        confirmButtonColor: "#007900",
+        confirmButtonText: "Ver Cupons",
+        showConfirmButton: true,
+      });
+      if (result.isConfirmed) {
+        navigate("/meus-cupons/");
+      }
     } catch (err) {
       console.error("Erro ao enviar:", err);
     }

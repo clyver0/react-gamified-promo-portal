@@ -6,7 +6,7 @@
 ![Axios Mock Adapter](https://img.shields.io/badge/Axios-Mock_Adapter-5A29E4?logo=axios&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animations-0055FF?logo=framer&logoColor=white)
 
-> **Live Demo:** `[ADICIONAR LINK DA VERCEL APÓS DEPLOY]`
+> **Live Demo:** https://react-gamified-promo-portal.vercel.app/
 >
 > **Modo Portfólio Interativo:** esta aplicação roda **100% no navegador**, sem necessidade de backend ou banco de dados externo. Todas as requisições REST são interceptadas na camada do Axios por um **Mock Adapter** com persistência em `localStorage`, mantendo intacta a arquitetura original de produção.
 

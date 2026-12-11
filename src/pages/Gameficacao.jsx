@@ -1,12 +1,14 @@
 import { useEffect, useState } from "react";
+import { useNavigate } from "react-router-dom";
+import Swal from "sweetalert2";
 import { Title } from "../Components/Title.jsx";
 import api from "../services/api.js";
 import { BalaoPremiado } from "../Components/Games/BalaoPremiado/BalaoPremiado.jsx"
 import { Loading } from "../Components/Loading.jsx";
-import { triggerSwal } from "../functions/swal.js";
 import Container from "../Components/Container.jsx";
 
 export const Gameficacao = () => {
+  const navigate = useNavigate();
   const [chances, setChances] = useState(0);
   const [loading, setLoading] = useState(true);
 
@@ -36,13 +38,22 @@ export const Gameficacao = () => {
 
     } catch (err) {
 
-      triggerSwal(
-        "Atenção!",
-        "Entre em contato com o SAC",
-        "error",
-        `${err}`,
-        "<a href='/meus-cupons/'>Ver Cupons</a>"
-      ).then(() => window.location.reload());
+      Swal.fire({
+        icon: "error",
+        title: "Atenção!",
+        text: "Entre em contato com o SAC",
+        html: `${err}`,
+        showCloseButton: true,
+        confirmButtonColor: "#BE0044",
+        confirmButtonText: "Ver Cupons",
+        showConfirmButton: true,
+      }).then((result) => {
+        if (result.isConfirmed) {
+          navigate("/meus-cupons/");
+        } else {
+          window.location.reload();
+        }
+      });
 
     }
   }

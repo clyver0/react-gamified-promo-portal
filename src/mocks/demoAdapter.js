@@ -291,8 +291,8 @@ export async function demoAdapter(config) {
     saveDemoState(state);
 
     const modalImagePath = isWin
-      ? "/gameficacao/molde_semborda_ganhou.png"
-      : "/gameficacao/molde_semborda_naoganhou.png";
+      ? "/gameficacao/modal/150.png"
+      : "/gameficacao/modal/loose.png";
     const modal = await loadLocalImageAsBase64(modalImagePath);
 
     return buildResponse(config, {
